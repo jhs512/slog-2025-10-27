@@ -4,13 +4,13 @@ import org.springframework.context.annotation.Configuration
 
 @Configuration
 class AppConfig(
-    private val _seqService: SeqService
+    private val _idGenerator: IdGenerator
 ) {
     companion object {
-        lateinit var seqService: SeqService
+        lateinit var idGenerator: IdGenerator
     }
 
     init {
-        seqService = _seqService
+        idGenerator = _idGenerator
     }
 }
